@@ -1,0 +1,4 @@
+librosa
+scikit-learn
+matplotlib
+numpy
